@@ -1,0 +1,1 @@
+Secret Impacket. Some modifications made to the orginal impacket code to evade telemetry. Trying to get rid of hardcoded locations and constants to avoid easy indicator of compromise. Will continously work on this project.
