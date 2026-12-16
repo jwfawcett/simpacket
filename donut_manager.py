@@ -203,12 +203,18 @@ class SMBArtifactManager:
         local_file,
         remote_file
     ):
+    # Generate a UUID directory name
+    # uuid_dir = str(uuid.uuid4())
+
+    # Build the remote path inside that UUID directory
+    #remote_path = f"{uuid_dir}/{remote_file}"
 
         with open(local_file, "rb") as file:
 
             self.connection.putFile(
                 share,
                 remote_file,
+                #will change remote_file to remote_path for next iteration
                 file.read
             )
 
@@ -216,6 +222,8 @@ class SMBArtifactManager:
             "SMB upload completed: %s",
             remote_file
         )
+   # return uuid_dir
+   # remove # and follow instructions to add UUID directory to be more discreet
 
     def download(
         self,
