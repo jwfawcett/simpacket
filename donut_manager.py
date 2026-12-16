@@ -9,6 +9,8 @@ import logging
 import os
 import subprocess
 import sys
+# this next import needed for UUID. Possibly name the share a UUID for stealth?
+# import uuid
 
 from datetime import datetime, timezone
 
