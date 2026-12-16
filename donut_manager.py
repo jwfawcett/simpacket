@@ -389,7 +389,7 @@ def handle_smb_download(args):
 def main():
 
     parser = argparse.ArgumentParser(
-        description="Impacket Donut Artifact Manager"
+        description="Impacket Donut Payload Installer - A project by John Fawcett"
     )
 
     subparsers = parser.add_subparsers(
