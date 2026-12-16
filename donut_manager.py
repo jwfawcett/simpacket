@@ -40,7 +40,7 @@ logger = logging.getLogger("DonutManager")
 
 
 # ============================================================
-# DONUT GENERATOR
+# DONUT GENERATOR - Need to add more stealthy flags!
 # ============================================================
 
 class DonutGenerator:
